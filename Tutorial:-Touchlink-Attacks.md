@@ -60,9 +60,9 @@ As a result, the spoofed device sends an ACK upon reception of a scan response, 
 
 An exemplary command triggering the identify action of a touchlink-device on channel 20 for a duration of 15 seconds, while spoofing another ZigBee device that is within the wireless range:
 
-`z3sec_touchlink --sdr -c 20 --src_panid 0xcfb3 --src_addr_ext 00:17:88:01:00:ed:5c:30 identify -d 15`
+`z3sec_touchlink --sdr -c 20 --src_panid 0xABCD --src_addr_ext 00:17:88:01:00:ed:5c:30 identify -d 15`
 
-This command spoofs another ZigBee device that does not necessarily supports touchlink commissioning. In our example, the spoofed device has the PAN ID 0xcfb3 and the extended address 00:17:88:01:00:ed:5c:30.
+This command spoofs another ZigBee device that does not necessarily supports touchlink commissioning. In our example, the spoofed device has the PAN ID 0xABCD and the extended address 00:17:88:01:00:ed:5c:30.
 
 ## Reset Device to Factory-New
 
@@ -72,4 +72,18 @@ To reset a touchlink-enabled device to factory new, please run following command
 
 This command scans for devices on channel 20, and if a target was found, resets the device to factory-new.
 
-## 
+## Change Channel
+
+To change the channel of a touchlink-enabled device, use following command:
+
+`z3sec_touchlink --sdr -c 20 update --channel_new 26`
+
+This command scans for devices on channel 20, and if a target was found, switches the channel of the device from 20 to 26.
+
+## Join to other network
+
+To join a touchlink-enabled device to another network, please run following command:
+
+`z3sec_touchlink --sdr -c 20 join --channel_new 26 --pan_id_new 0xABCD --network_key BAD1CECAFEFEED8BEEFD00DEB00BFA11`
+
+This command scans for devices on channel 20, and if a target was found, joins the device to the network with PAN ID 0xABCD on channel 26 and sets the network key to 0xBAD1CECAFEFEED8BEEFD00DEB00BFA11.
