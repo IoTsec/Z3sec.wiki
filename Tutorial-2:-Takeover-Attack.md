@@ -14,7 +14,7 @@ Then choose a target device.
 
 ## Join Target to the Attackers Network
 
-Please note that this attack requires knowledge of the ZLL Master Key. Please provide this key in `~/.config/z3sec/zll_master_key.txt`.
+_Please note that this attack requires knowledge of the ZLL Master Key. Please provide this key in `~/.config/z3sec/zll_master_key.txt`._
 
 To join the target device to the attackers network, please run following command:
 
