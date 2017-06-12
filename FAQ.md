@@ -1,5 +1,12 @@
 [UNDER CONSTRUCTION]
 
+## What Radios are supported?
+
+Z3sec is tested with following radio transceivers:
+
+* Ettus USRP B200 
+* Tmote Sky
+
 ## What Products are affected by the touchlink vulnerabilities?
 
 We tested following ZigBee-certified products:
@@ -8,4 +15,11 @@ We tested following ZigBee-certified products:
 * Philips Hue
 * Osram Lightify
 
-Please note that we informed the vendors before publishing the results.
+## What if I do not receive scan responses?
+
+If you cannot find touchlink-enabled devices, try the following:
+
+* Check if the touchlink-enabled device is supplied with power
+* Move the radio transeiver closer (less than a meter) to the target
+* Experiment with different TX gain and antenna settings
+* Repeat the scan multiple times
