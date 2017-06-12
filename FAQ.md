@@ -9,7 +9,7 @@ Z3sec is tested with following radio transceivers:
 
 ## What Products are affected by the touchlink vulnerabilities?
 
-We tested following ZigBee-certified products:
+We successfully tested following ZigBee-certified products:
 * GE Link hub and bulbs
 * IKEA Tradfri bulbs
 * Philips Hue bridge and bulbs
