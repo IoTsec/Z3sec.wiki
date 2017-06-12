@@ -84,6 +84,8 @@ This command scans for devices on channel 20, and if a target was found, switche
 
 ## Join to other network
 
+Please note that this attack requires knowledge of the ZLL Master Key. Please provide this key in `~/.config/z3sec/zll_master_key.txt`.
+
 To join a touchlink-enabled device to another network, please run following command:
 
 `z3sec_touchlink --sdr -c 20 join --channel_new 26 --pan_id_new 0xABCD --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
