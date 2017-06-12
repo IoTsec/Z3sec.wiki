@@ -2,6 +2,8 @@
 
 This tutorial describes a way to take-over ZigBee-certified light bulbs. The goal is to join the bulb, denoted as target, to the network of the attacker. In the second step, we want to change the color of the light (assuming that the bulb supports colored light).
 
+We assume the usage of an USRP as radio transceiver. If you are using a KillerBee radio (e.g., connected to `/dev/ttyUSB0`), please substitute `--sdr` with `--kb /dev/ttyUSB0`.
+
 ## Scan for Targets
 
 First of all, scan for touchlink-enabled devices: 
@@ -14,22 +16,23 @@ Then select the target device.
 
 To join the target device to the attackers network, please run following command:
 
-`z3sec_touchlink --sdr -c <ch> join --channel_new 26 --pan_id_new 0xABCD --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
+`z3sec_touchlink --sdr -c <ch> join --channel_new 26 --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
-This command scans for the target on channel <ch>, and if a device was found, joins the device to the network with PAN ID 0xABCD on channel 26 and sets the network key to 0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
+This command scans for the target on channel <ch>, and if a device was found, joins the device to the network on channel 26 and sets the network key to 0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
 
 ## Control the Target
 
 In order to control the target, use following command:
 
-`z3sec_control --sdr --channel 26 --pan_id 0xABCD --nwk_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
+`z3sec_control --sdr --c 26 --pan_id 0xABCD --nwk_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
 Please note that the parameters need to match the configuration of the attackers network.
 
 Now, a Scapy interface opens that should look like this:
 
 ```
-TBD
+Z3sec control console (utilizing IPython):
+In [1]: 
 ```
 ### Show Available Devices of the Network
 
