@@ -47,7 +47,15 @@ It might be necessary to wait 1-2 minutes after power-up before running this com
 The output should look like this:
 
 ```
-TBD
+Network: 0
+pan_id:      0xABCD
+ext_pan_id:  DE:FE:C8:ED:DE:FE:C8:ED
+network_key: a0a1a2a3a4a5a6a7a8a9aaabacadaeaf
+# Devices:   2
+# |addr   |ext_addr                |mac_sqn |nwk_sqn |sec_fc  |aps_fc |zcl_sqn |zdp_sqn |
+=========================================================================================
+0 |0xBAAD |DD:FF:88:0D:EE:FF:CC:66 |148     |229     |8323398 |3298   |23      |None    |
+1 |0xFA11 |EE:EE:28:0D:55:F1:98:1E |38      |112     |7249729 |2384   |6       |None    |
 ```
 
 ### Create Phantom Device
@@ -58,19 +66,14 @@ To create a phantom device, please run following command:
 
 `>>> create_phantom_device(0)`
 
-The output should look like this:
-
-```
-TBD
-```
 
 ### Turn Target On and Off
 
 The general structure of sending a command looks like this:
 
-`send(<network ID>, <receiver ID>, <sender ID>, <command>)`
+`send(<network ID>, <source device ID>, <destination device ID>, <command>)`
 
-In our case, `network ID` is 0, `receiver ID` is 1, and `sender ID` is 0.
+In our case, `network ID` is 0, `source device ID` is 1, and `destination device ID` is 0.
 
 Now, we want to turn the target on and off. Thus, we use the phantom device to send commands to the target.
 
