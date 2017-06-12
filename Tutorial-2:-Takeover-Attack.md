@@ -93,7 +93,7 @@ To change the color of the target, please run following command:
 
 `>>> send(0,1,0, pkt_red)`
 
-The command `pkt_red` can also be substituted with `pkt_blue` and `pkt_green`. Further colors can be manually added in ´FILENAME´. 
+The command `pkt_red` can also be substituted with `pkt_blue`, `pkt_green`, and `pkt_white`. 
 
 Please note that these commands only work for bulbs that support colored light. 
 If the target is not responding, please run this command multiple times.
