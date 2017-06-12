@@ -23,3 +23,10 @@ If you cannot find touchlink-enabled devices, try the following:
 * Move the radio transeiver closer (less than a meter) to the target
 * Experiment with different TX gain and antenna settings
 * Repeat the scan multiple times
+
+## Do I need the ZLL Master Key?
+
+The ZLL Master Key (in ZigBee 3.0 denoted as 'preconfigured touchlink link key') is used to encrypt the network key.
+This functionality is relevant for `z3sec_touchlink` (only `join`), `z3sec_key_extract` and `z3sec_control`.
+
+The ZLL Master Key was leaked on Twitter in 2015. In order to use the full functionality of the Z3sec tools, please enter the key in `~/.config/z3sec/zll_master_key.txt`.
