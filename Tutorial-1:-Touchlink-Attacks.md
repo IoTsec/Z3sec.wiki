@@ -1,6 +1,8 @@
 [UNDER CONSTRUCTION]
 
-In the following, we present instructions to pentest ZigBee-certified devices that support touchlink commissioning. We assume the usage of an USRP as radio transceiver. If you are using a KillerBee radio (e.g., connected to `/dev/ttyUSB0`), please substitute `--sdr` with `--kb /dev/ttyUSB0`.
+In the following, we present instructions to pentest ZigBee-certified devices that support touchlink commissioning. 
+
+We assume the usage of an USRP as radio transceiver. If you are using a KillerBee radio (e.g., connected to `/dev/ttyUSB0`), please substitute `--sdr` with `--kb /dev/ttyUSB0`.
 
 ## Setup
 
