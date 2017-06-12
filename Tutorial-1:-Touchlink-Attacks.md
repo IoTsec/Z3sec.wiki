@@ -29,7 +29,12 @@ Scan all ZigBee channels for touchlink-enabled devices:
 
 If you find a touchlink-enabled device, the output looks similar to the following:
 
-TBD
+```
+Scan responses overview:
+# |RSSI |channel |src_pan_id |src_addr                |
+=======================================================
+0 |0    |20      |0xe21      |00:17:88:01:10:4f:44:e8 |
+```
 
 Alternatively, you can scan just specific channels (e.g., channel 20) via:
 
@@ -66,6 +71,8 @@ To reset a touchlink-enabled device to factory new, please run following command
 `z3sec_touchlink --sdr -c 20 reset`
 
 This command scans for devices on channel 20, and if a target was found, resets the device to factory-new.
+
+You can verify the successful reset via a device scan: the PAN ID of the touchlink-enabled device has changed. Also, the channel of the device might be changed.
 
 ## Change Channel
 
