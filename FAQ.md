@@ -10,10 +10,10 @@ Z3sec is tested with following radio transceivers:
 ## What Products are affected by the touchlink vulnerabilities?
 
 We tested following ZigBee-certified products:
-* GE Link
-* IKEA Tradfri
-* Philips Hue
-* Osram Lightify
+* GE Link hub and bulbs
+* IKEA Tradfri bulbs
+* Philips Hue bridge and bulbs
+* Osram Lightify gateway and bulbs
 
 ## What if I do not receive scan responses?
 
