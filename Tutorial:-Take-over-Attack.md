@@ -14,19 +14,19 @@ Then select the target device.
 
 To join the target device to the attackers network, please run following command:
 
-`z3sec_touchlink --sdr -c <ch> join --channel_new 26 --pan_id_new 0xABCD --network_key BAD1CECAFEFEED8BEEFD00DEB00BFA11`
+`z3sec_touchlink --sdr -c <ch> join --channel_new 26 --pan_id_new 0xABCD --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
-This command scans for the target on channel <ch>, and if a device was found, joins the device to the network with PAN ID 0xABCD on channel 26 and sets the network key to 0xBAD1CECAFEFEED8BEEFD00DEB00BFA11. The new configuration (channel, PAN ID, network Key) can be freely chosen.
+This command scans for the target on channel <ch>, and if a device was found, joins the device to the network with PAN ID 0xABCD on channel 26 and sets the network key to 0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
 
 ## Control the Target
 
 In order to control the target, use following command:
 
-`z3sec_control --sdr --channel 26 --pan_id 0xABCD --nwk_key BAD1CECAFEFEED8BEEFD00DEB00BFA11`
+`z3sec_control --sdr --channel 26 --pan_id 0xABCD --nwk_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
-Please note that the parameters have to match the configuration of the attackers network.
+Please note that the parameters need to match the configuration of the attackers network.
 
-Now, a Scapy interface opens that should look similar to this:
+Now, a Scapy interface opens that should look like this:
 
 ```
 TBD
@@ -37,7 +37,7 @@ To show a list of all available device, please enter:
 
 `>>> show()`
 
-It might be necessary to wait 1-2 minutes after power up before running this command.
+It might be necessary to wait 1-2 minutes after power-up before running this command.
 
 The output should look like this:
 
@@ -47,7 +47,7 @@ TBD
 
 ### Create Phantom Device
 
-A phantom device might be needed if there is not other device in the network except the target. The phantom device can be seen as a virtual device that sends the commands to the target.
+A phantom device might be needed if there is not other device in the network except the target. The phantom device is a virtual device that sends the commands to the target.
 
 To create a phantom device, please run following command:
 
@@ -61,7 +61,13 @@ TBD
 
 ### Turn Target On and Off
 
-Now, we want to turn the target on and off.
+The general structure of sending a command looks like this:
+
+`send(<network ID>, <receiver ID>, <sender ID>, <command>)`
+
+In our case, `network ID` is 0, `receiver ID` is 1, and `sender ID` is 0.
+
+Now, we want to turn the target on and off. Thus, we use the phantom device to send commands to the target.
 
 Turn off:
 
@@ -69,7 +75,7 @@ Turn off:
 
 Turn on:
 
-'>>> send(0,1,0, pkt_on)'
+`>>> send(0,1,0, pkt_on)`
 
 If the target is not responding, please run this command multiple times.
 
@@ -81,4 +87,5 @@ To change the color of the target, please run following command:
 
 The command `pkt_red` can also be substituted with `pkt_blue` and `pkt_green`. Further colors can be manually added in ´FILENAME´. 
 
-Please note that these commands only work for bulbs that support colored light.
+Please note that these commands only work for bulbs that support colored light. 
+If the target is not responding, please run this command multiple times.
