@@ -45,18 +45,13 @@ If you cannot find touchlink-enabled devices, try the following:
 
 To trigger the identify action of a touchlink-enabled device, please run following command:
 
-
+`z3sec_touchlink --sdr -c 20 identify -d 15`
 
 This command scans for devices on channel 20, and if a target was found, triggers the identify action for 15 seconds.
 
 ### ACK Spoofing
 
-If the triggering of the identify action does not work, please follow these instructions. 
-
-Some touchlink-enabled devices require an MAC-layer acknowledgment (ACK) on the reception of the scan response. If they do not receive an ACK within a specified time frame of 864 microseconds, they drop further communication. 
-Z3sec is too slow in sending this ACK since the processing of the received ZigBee frames is not performed on the hardware platform but in software, and therefore delayed for a few milliseconds.
-However, we can impersonate an existing ZigBee device, referred to as spoofed device, by setting the extended source address of the scan request to the extended address of the spoofed device. 
-As a result, the spoofed device sends an ACK upon reception of a scan response, even if this device had never sent any scan request. This is an inherent feature of the IEEE 802.15.4 MAC layer, and we can leverage this mechanism for “providing” ACKs timely. 
+If the triggering of the identify action does not work, please follow ACK Spoofing instructions. 
 
 An exemplary command triggering the identify action of a touchlink-device on channel 20 for a duration of 15 seconds, while spoofing another ZigBee device that is within the wireless range:
 
