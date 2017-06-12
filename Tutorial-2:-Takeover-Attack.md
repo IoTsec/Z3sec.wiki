@@ -10,7 +10,7 @@ First of all, scan for touchlink-enabled devices:
 
 `z3sec_touchlink --sdr -c all scan`
 
-Then select the target device.
+Then choose a target device.
 
 ## Join Target to the Attackers Network
 
