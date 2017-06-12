@@ -45,7 +45,7 @@ If you cannot find touchlink-enabled devices, try the following:
 
 To trigger the identify action of a touchlink-enabled device, please run following command:
 
-`z3sec_touchlink --sdr -c 20 identify -d 15`
+
 
 This command scans for devices on channel 20, and if a target was found, triggers the identify action for 15 seconds.
 
