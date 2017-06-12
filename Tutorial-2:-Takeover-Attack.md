@@ -40,7 +40,7 @@ In [1]:
 
 To show a list of all available device, please enter:
 
-`>>> show()`
+`In [x]: show()`
 
 It might be necessary to wait 1-2 minutes after power-up before running this command.
 
@@ -64,7 +64,7 @@ A phantom device might be needed if there is not other device in the network exc
 
 To create a phantom device, please run following command:
 
-`>>> create_phantom_device(0)`
+`In [x]: create_phantom_device(0)`
 
 
 ### Turn Target On and Off
@@ -79,11 +79,11 @@ Now, we want to turn the target on and off. Thus, we use the phantom device to s
 
 Turn off:
 
-`>>> send(0,1,0, pkt_off)`
+`In [x]: send(0,1,0, pkt_off)`
 
 Turn on:
 
-`>>> send(0,1,0, pkt_on)`
+`In [x]: send(0,1,0, pkt_on)`
 
 If the target is not responding, please run this command multiple times.
 
@@ -91,7 +91,7 @@ If the target is not responding, please run this command multiple times.
 
 To change the color of the target, please run following command:
 
-`>>> send(0,1,0, pkt_red)`
+`In [x]: send(0,1,0, pkt_red)`
 
 The command `pkt_red` can also be substituted with `pkt_blue`, `pkt_green`, and `pkt_white`. 
 
