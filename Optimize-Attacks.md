@@ -28,4 +28,17 @@ Example:
 `z3sec_touchlink --sdr -c 20 identify -d 15 --broadcast`
 
 
-## Omit Scan 
+## Circumvent Proximity Check
+
+Some ZigBee-certified products have a bug in the implementation of the touchlink proximity check. This bug was first discovered by [Ronen et al.](http://iotworm.eyalro.net/). 
+
+Procedure: A scan request is omitted and only a single touchlink command is sent.
+The identify packet deviates from the specification in two aspects.
+In the MAC layer, the destination address mode is set to 2 (short address) and the MAC destination is set to 0xffff (broadcast).
+On application layer, the inter-PAN transaction ID is set to zero.
+
+To exploit the bug in the proximity check, please add the flag `--noscan`.
+
+Example:
+
+`z3sec_touchlink --sdr -c 20 identify -d 15 --noscan`
