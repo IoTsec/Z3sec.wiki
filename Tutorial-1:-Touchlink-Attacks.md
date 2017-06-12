@@ -86,7 +86,7 @@ This command scans for devices on channel 20, and if a target was found, switche
 
 ## Join to other network
 
-Please note that this attack requires knowledge of the ZLL Master Key. Please provide this key in `~/.config/z3sec/zll_master_key.txt`.
+_Please note that this attack requires knowledge of the ZLL Master Key. Please provide this key in `~/.config/z3sec/zll_master_key.txt`._
 
 To join a touchlink-enabled device to another network, please run following command:
 
