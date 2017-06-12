@@ -21,7 +21,7 @@ Procedure: The scan request is broadcasted according to the specification and th
 Afterwards, it waits for 0.25 seconds but does not try to receive any scan responses.
 Then, it broadcasts an identify command (like before) but includes the non-zero inter-PAN transaction ID from the foregoing scan request.
 
-To send a broadcast command, please add the flag `--broadcast`.
+To send a broadcast command with Z3sec, please add the flag `--broadcast`.
 
 Example:
 
@@ -33,11 +33,11 @@ Example:
 Some ZigBee-certified products have a bug in the implementation of the touchlink proximity check. This bug was first discovered by [Ronen et al.](http://iotworm.eyalro.net/)
 
 Procedure: A scan request is omitted and only a single touchlink command is sent.
-The identify packet deviates from the specification in two aspects.
+The touchlink command packet deviates from the specification in two aspects.
 In the MAC layer, the destination address mode is set to 2 (short address) and the MAC destination is set to 0xffff (broadcast).
 On application layer, the inter-PAN transaction ID is set to zero.
 
-To exploit the bug in the proximity check, please add the flag `--noscan`.
+To exploit the bug in the proximity check with Z3sec, please add the flag `--noscan`.
 
 Example:
 
