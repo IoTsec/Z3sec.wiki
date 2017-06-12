@@ -20,7 +20,7 @@ To join the target device to the attackers network, please run following command
 
 `z3sec_touchlink --sdr -c <ch> join --channel_new 26 --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
-This command scans for the target on channel <ch>, and if a device was found, joins the device to the network on channel 26 and sets the network key to 0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
+This command scans for the target on channel <ch>, and if a device was found, joins the device to the network on channel 26 and sets the network key to `0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF`. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
 
 ## Control the Target
 
