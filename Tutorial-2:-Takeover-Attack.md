@@ -1,6 +1,6 @@
 [UNDER CONSTRUCTION]
 
-This tutorial describes a way to take-over ZigBee-certified light bulbs. The goal is to join the bulb, denoted as target, to the network of the attacker. In the second step, we want to change the color of the light to red (assuming that the bulb supports colored light).
+This tutorial describes a way to take-over ZigBee-certified light bulbs. The goal is to join the bulb, denoted as target, to the network of the attacker. In the second step, we want to change the color of the light (assuming that the bulb supports colored light).
 
 ## Scan for Targets
 
