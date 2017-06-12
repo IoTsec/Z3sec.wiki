@@ -30,7 +30,7 @@ Example:
 
 ## Circumvent Proximity Check
 
-Some ZigBee-certified products have a bug in the implementation of the touchlink proximity check. This bug was first discovered by [Ronen et al.](http://iotworm.eyalro.net/). 
+Some ZigBee-certified products have a bug in the implementation of the touchlink proximity check. This bug was first discovered by [Ronen et al.](http://iotworm.eyalro.net/)
 
 Procedure: A scan request is omitted and only a single touchlink command is sent.
 The identify packet deviates from the specification in two aspects.
