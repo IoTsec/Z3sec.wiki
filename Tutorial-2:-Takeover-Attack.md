@@ -6,7 +6,7 @@ We assume the usage of an USRP as radio transceiver. If you are using a KillerBe
 
 ## Scan for Targets
 
-First of all, scan for touchlink-enabled devices: 
+First of all, scan for touchlink-enabled devices:
 
 `z3sec_touchlink --sdr -c all scan`
 
@@ -20,7 +20,7 @@ To join the target device to the attackers network, please run following command
 
 `z3sec_touchlink --sdr -c <ch> join --channel_new 26 --network_key A0A1A2A3A4A5A6A7A8A9AAABACADAEAF`
 
-This command scans for the target on channel <ch>, and if a device was found, joins the device to the network on channel 26 and sets the network key to `0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF`. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
+This command scans for the target on channel \<ch\>, and if a device was found, joins the device to the network on channel 26 and sets the network key to `0xA0A1A2A3A4A5A6A7A8A9AAABACADAEAF`. The new configuration (channel, 16-bit PAN ID, 128-bit network Key) can be set to any arbitrary value.
 
 ## Control the Target
 
@@ -34,7 +34,7 @@ Now, a Scapy interface opens that should look like this:
 
 ```
 Z3sec control console (utilizing IPython):
-In [1]: 
+In [1]:
 ```
 ### Show Available Devices of the Network
 
@@ -42,7 +42,8 @@ To show a list of all available device, please enter:
 
 `In [x]: show()`
 
-It might be necessary to wait 1-2 minutes after power-up before running this command.
+It might be necessary to wait 1-2 minutes after power-up before devices are discovered and displayed.
+(Make sure that all addresses, sequence numbers (except `zdp_sqn`), and frame counters of a device are discovered before using it for spoofing.)
 
 The output should look like this:
 
@@ -62,10 +63,11 @@ network_key: a0a1a2a3a4a5a6a7a8a9aaabacadaeaf
 
 A phantom device might be needed if there is not other device in the network except the target. The phantom device is a virtual device that sends the commands to the target.
 
-To create a phantom device, please run following command:
+To create a phantom device for the network with the number 0, please run following command:
 
 `In [x]: create_phantom_device(0)`
 
+A new device should show up in the network when executing the `show()` command.
 
 ### Turn Target On and Off
 
@@ -93,7 +95,7 @@ To change the color of the target, please run following command:
 
 `In [x]: send(0,1,0, pkt_red)`
 
-The command `pkt_red` can also be substituted with `pkt_blue`, `pkt_green`, and `pkt_white`. 
+The command `pkt_red` can also be substituted with `pkt_blue`, `pkt_green`, and `pkt_white`.
 
 Please note that these commands only work for bulbs that support colored light. 
 If the target is not responding, please run this command multiple times.
