@@ -15,6 +15,10 @@ We successfully tested following ZigBee-certified products:
 * Philips Hue bridge and bulbs
 * Osram Lightify gateway and bulbs
 
+## What operating systems are supported by Z3sec?
+
+Currently, the install script is tailored for Ubuntu 16.04/16.10.
+
 ## What if I do not receive scan responses?
 
 If you cannot find touchlink-enabled devices, try the following:
