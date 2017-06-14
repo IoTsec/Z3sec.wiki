@@ -20,7 +20,7 @@ We successfully tested following ZigBee-certified products:
 If you cannot find touchlink-enabled devices, try the following:
 
 * Check if the touchlink-enabled device is supplied with power
-* Move the radio transeiver closer (less than a meter) to the target
+* Move the radio transceiver closer (less than a meter) to the target
 * Experiment with different TX gain and antenna settings
 * Repeat the scan multiple times
 
