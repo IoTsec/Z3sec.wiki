@@ -15,8 +15,14 @@ This command spoofs another ZigBee device that does not necessarily supports tou
 
 ## Circumventing the Touchlink Proximity Check
 
-The touchlink protocol describes a RSSI based proximity check that should enforce that a touchlink initiator is within close proximity to the touchlink target in order to send touchlink commands.
-However, some (old) touchlink-enabled devices contain buggy ZigBee stacks, which can be exploited to circumvent this proximity check.
+In the ZigBee specication, the manufacturers are advised to limit
+the wireless range of touchlink commands such that only ZigBee
+devices in close proximity are able to perform the touchlink commissioning
+procedure. This limitation, denoted as proximity check,
+should be implemented in a way that the received signal strength
+of an initiator device must be above a certain threshold.
+
+However, some (old) touchlink-enabled devices implement flawed ZigBee stacks, which can be exploited in order to circumvent this proximity check.
 
 We encountered two types of incorrect processing of touchlink frames:
 
