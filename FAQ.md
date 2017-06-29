@@ -34,3 +34,7 @@ The ZLL Master Key (in ZigBee 3.0 denoted as 'preconfigured touchlink link key')
 This functionality is relevant for `z3sec_touchlink` (only `join`), `z3sec_key_extract` and `z3sec_control`.
 
 The ZLL Master Key was leaked on Twitter in 2015 and can be found online. In order to use the full functionality of the Z3sec tools, please enter the key in `~/.config/z3sec/touchlink_crypt.ini` in the format `9F55...`. 
+
+## What if I overwrote the `touchlink_crypt.ini`?
+
+Please delete `touchlink_crypt.ini` and restart an arbitrary tool of Z3sec. Then, the file will be restored with an empty ZLL Master Key field.
