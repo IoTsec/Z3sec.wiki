@@ -33,4 +33,4 @@ If you cannot find touchlink-enabled devices, try the following:
 The ZLL Master Key (in ZigBee 3.0 denoted as 'preconfigured touchlink link key') is used to encrypt the network key.
 This functionality is relevant for `z3sec_touchlink` (only `join`), `z3sec_key_extract` and `z3sec_control`.
 
-The ZLL Master Key was leaked on Twitter in 2015 and can be found online. In order to use the full functionality of the Z3sec tools, please enter the key in `~/.config/z3sec/zll_master_key.txt` in the format `9F55...`. 
+The ZLL Master Key was leaked on Twitter in 2015 and can be found online. In order to use the full functionality of the Z3sec tools, please enter the key in `~/.config/z3sec/touchlink_crypt.ini` in the format `9F55...`. 
