@@ -1,5 +1,3 @@
-[UNDER CONSTRUCTION]
-
 ## What Radios are supported?
 
 Z3sec is tested with following radio transceivers:
