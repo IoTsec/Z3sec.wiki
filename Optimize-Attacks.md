@@ -1,5 +1,3 @@
-[UNDER CONSTRUCTION]
-
 ## ACK Spoofing
 
 Some touchlink-enabled devices require an MAC-layer acknowledgment (ACK) on the reception of the scan response. If they do not receive an ACK within a specified time frame of 864 microseconds, they drop further communication.
