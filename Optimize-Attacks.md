@@ -7,7 +7,7 @@ As a result, the spoofed device sends an ACK upon reception of a scan response, 
 
 An exemplary command triggering the identify action of a touchlink-device on channel 20 for a duration of 15 seconds, while spoofing another ZigBee device that is within the wireless range:
 
-`z3sec_touchlink --sdr -c 20 --src_panid 0xABCD --src_addr_ext 00:17:88:01:00:ed:5c:30 identify --target 11:22:33:33:55:66:77:88 -d 15`
+`z3sec_touchlink --sdr -c 20 --src_pan_id 0xABCD --src_addr_ext 00:17:88:01:00:ed:5c:30 identify --target 11:22:33:33:55:66:77:88 -d 15`
 
 This command spoofs another ZigBee device that does not necessarily supports touchlink commissioning. In our example, the spoofed device has the PAN ID `0xABCD` and the extended address `00:17:88:01:00:ed:5c:30`.
 
